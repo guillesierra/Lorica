@@ -1,12 +1,12 @@
 {
-  "lastAttemptAt": "2026-12-17T11:47:59.974Z",
-  "lastSuccessfulAt": "2026-12-17T11:47:59.974Z",
+  "lastAttemptAt": "2026-12-18T11:28:44.593Z",
+  "lastSuccessfulAt": "2026-12-18T11:28:44.593Z",
   "status": "synced-active-feed",
   "feeds": {
     "phishing-domains": {
       "url": "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt",
       "status": "ok",
-      "sourceLines": 393249
+      "sourceLines": 393367
     },
     "phishing-urls": {
       "url": "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-links-ACTIVE.txt",
